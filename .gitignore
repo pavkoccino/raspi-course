@@ -1,0 +1,52 @@
+# Ignore text files
+*.txt
+
+# Ignore image files
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+
+# Ignore video files
+*.mp4
+*.MP4
+
+# Optional: Ignore other common media files
+*.png
+*.gif
+*.bmp
+*.tiff
+*.avi
+*.mov
+*.wmv
+*.flv
+*.webm
+
+# Optional: Ignore log files and temporary files
+*.log
+*.tmp
+*.temp
+*~
+
+# Optional: Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Optional: Ignore IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Optional: Ignore OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
